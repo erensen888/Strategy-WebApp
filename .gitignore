@@ -1,0 +1,28 @@
+# Next.js build outputs
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Environment variables (if ever added)
+.env
+.env.local
+.env.*.local
+
+# TypeScript build info
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Claude Code local config
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.suo
+*.user
+
+# pnpm
+.pnpm-store/
